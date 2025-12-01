@@ -6,5 +6,5 @@ var age = currentYear - birthYear;
 
 
 
-alert("Hello " + name + "! your age is " + age + "year.");
+alert("Congratulations! " + name + "! your age is " + age + "year.");
 
